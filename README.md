@@ -1,14 +1,18 @@
 <!-- Banner -->
 <p align="center">
-  <img src="banner.svg" alt="Kiran Kumari, Backend Engineer: Java 21, Spring Boot, Microservices" />
+  <img src="banner.svg" alt="Kiran Kumari, Java Backend Engineer: Spring Boot, AI and LLMs, RAG" />
 </p>
 
 ---
 
 ## 👋 Hi there, I'm Kiran Kumari!
-💻 I'm a Backend Software Engineer with 2 years of experience building scalable, secure applications using **Java 21, Spring Boot, Microservices, and Apache Kafka**. At Incture Technologies I work on accounts payable automation, taking invoices from AI-powered data extraction through to posting in SAP S/4HANA.
+💻 I'm a Java Backend Developer who also builds with AI. I have 2 years of experience building scalable, secure applications using **Java 21, Spring Boot, Microservices, and Apache Kafka**.
+
+🤖 On the AI side, I work with **LLMs, RAG, LangChain, LangGraph, and AI Agents**, using Spring AI and FastAPI. At Incture Technologies I bring the two together in accounts payable automation, taking invoices from AI-powered data extraction through to posting in SAP S/4HANA.
 
 ## When I code, I rely on
+
+### ☕ Java & Backend
 <div>
   <img src="https://img.shields.io/badge/Java%2021-0D0221?style=for-the-badge&logo=openjdk&logoColor=FF2E63" alt="Java 21"/>
   <img src="https://img.shields.io/badge/Spring%20Boot-0D0221?style=for-the-badge&logo=springboot&logoColor=00F5A0" alt="Spring Boot"/>
@@ -37,13 +41,25 @@
   <img src="https://img.shields.io/badge/JUnit%205-0D0221?style=for-the-badge&logo=junit5&logoColor=00F5A0" alt="JUnit 5"/>
   <img src="https://img.shields.io/badge/Postman-0D0221?style=for-the-badge&logo=postman&logoColor=FF5F1F" alt="Postman"/>
   <img src="https://img.shields.io/badge/Swagger-0D0221?style=for-the-badge&logo=swagger&logoColor=00F5A0" alt="Swagger"/>
+  <img src="https://img.shields.io/badge/SAP%20BTP-0D0221?style=for-the-badge&logo=sap&logoColor=00B0FF" alt="SAP BTP"/>
+</div>
 
+### 🤖 AI & GenAI
+<div>
+  <img src="https://img.shields.io/badge/LLMs-0D0221?style=for-the-badge" alt="LLMs"/>
+  <img src="https://img.shields.io/badge/RAG-0D0221?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/AI%20Agents-0D0221?style=for-the-badge" alt="AI Agents"/>
   <img src="https://img.shields.io/badge/LangChain-0D0221?style=for-the-badge&logo=langchain&logoColor=00F5FF" alt="LangChain"/>
   <img src="https://img.shields.io/badge/LangGraph-0D0221?style=for-the-badge&logo=langgraph&logoColor=A259FF" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/RAG-0D0221?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/MCP-0D0221?style=for-the-badge&logo=modelcontextprotocol&logoColor=FFFFFF" alt="MCP"/>
+
   <img src="https://img.shields.io/badge/Spring%20AI-0D0221?style=for-the-badge&logo=spring&logoColor=00F5A0" alt="Spring AI"/>
   <img src="https://img.shields.io/badge/FastAPI-0D0221?style=for-the-badge&logo=fastapi&logoColor=00F5A0" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/SAP%20BTP-0D0221?style=for-the-badge&logo=sap&logoColor=00B0FF" alt="SAP BTP"/>
+  <img src="https://img.shields.io/badge/OpenAI-0D0221?style=for-the-badge" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/Gemini-0D0221?style=for-the-badge&logo=googlegemini&logoColor=4D96FF" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Claude-0D0221?style=for-the-badge&logo=claude&logoColor=FF5F1F" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-0D0221?style=for-the-badge" alt="Prompt Engineering"/>
+  <img src="https://img.shields.io/badge/Vector%20Embeddings-0D0221?style=for-the-badge" alt="Vector Embeddings"/>
 </div>
 
 ## 🏆 Achievements
