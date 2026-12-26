@@ -10,6 +10,8 @@
 
 🤖 On the AI side, I work with **LLMs, RAG, LangChain, LangGraph, and AI Agents**, using Spring AI and FastAPI. At Incture Technologies I bring the two together in accounts payable automation, taking invoices from AI-powered data extraction through to posting in SAP S/4HANA.
 
+🌐 **Portfolio:** [kiran-kumari.netlify.app](https://kiran-kumari.netlify.app/)
+
 ## When I code, I rely on
 
 ### ☕ Java & Backend
@@ -72,6 +74,10 @@
 ## Let's Connect!
 
 <p align="center">
+<a href="https://kiran-kumari.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-0D0221?style=for-the-badge&logo=netlify&logoColor=00F5A0" alt="Portfolio"/>
+</a>
+
 <a href="https://www.linkedin.com/in/kiran-kumari-693a191a8/">
   <img src="https://img.shields.io/badge/LinkedIn-0D0221?style=for-the-badge" alt="LinkedIn"/>
 </a>
