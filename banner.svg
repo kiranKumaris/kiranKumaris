@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Kiran Kumari, Backend Engineer: Java 21, Spring Boot, Microservices">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Kiran Kumari, Java Backend Engineer: Spring Boot, AI and LLMs, RAG">
 <defs><radialGradient id="b" cx=".8" cy=".42" r=".75"><stop offset="0" stop-color="#0c3c92"/><stop offset=".5" stop-color="#06164a"/><stop offset="1" stop-color="#030a22"/></radialGradient><linearGradient id="n"><stop offset="0" stop-color="#19b5ff"/><stop offset="1" stop-color="#3d6bff"/></linearGradient><linearGradient id="u"><stop offset="0" stop-color="#1c8cff"/><stop offset="1" stop-color="#1c8cff" stop-opacity="0"/></linearGradient><linearGradient id="f" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#000"/></linearGradient><pattern id="d" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.8" fill="#2f7bff"/></pattern><mask id="m"><rect width="320" height="200" fill="url(#f)"/></mask></defs>
 <rect width="1200" height="480" rx="10" fill="url(#b)"/><rect width="320" height="200" fill="url(#d)" mask="url(#m)" opacity=".5"/>
 <g fill="none" stroke="#2468d8" stroke-width="1.2" opacity=".6"><path d="M430 52h60l32-32h70M640 84h50l28-46h110M1090 30l-24 28h-80"/><circle cx="430" cy="52" r="3"/><circle cx="640" cy="84" r="3"/><circle cx="1090" cy="30" r="3"/></g>
 <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" fill="#fff"><text x="76" y="158" font-size="78" font-weight="700" textLength="220" lengthAdjust="spacingAndGlyphs">Kiran</text><text x="318" y="158" font-size="78" font-weight="700" font-style="italic" fill="url(#n)" textLength="290" lengthAdjust="spacingAndGlyphs">Kumari</text>
-<text x="76" y="210" font-size="22" font-weight="600" textLength="178" lengthAdjust="spacingAndGlyphs">Backend Engineer</text>
-<path d="M267 192v22" stroke="#2f9bff" stroke-width="2"/>
-<text x="280" y="210" font-size="22" font-weight="600" textLength="74" lengthAdjust="spacingAndGlyphs">Java 21</text>
-<path d="M367 192v22" stroke="#2f9bff" stroke-width="2"/>
-<text x="380" y="210" font-size="22" font-weight="600" textLength="118" lengthAdjust="spacingAndGlyphs">Spring Boot</text>
-<path d="M511 192v22" stroke="#2f9bff" stroke-width="2"/>
-<text x="524" y="210" font-size="22" font-weight="600" textLength="140" lengthAdjust="spacingAndGlyphs">Microservices</text>
+<text x="76" y="210" font-size="22" font-weight="600" textLength="226" lengthAdjust="spacingAndGlyphs">Java Backend Engineer</text>
+<path d="M315 192v22" stroke="#2f9bff" stroke-width="2"/>
+<text x="328" y="210" font-size="22" font-weight="600" textLength="118" lengthAdjust="spacingAndGlyphs">Spring Boot</text>
+<path d="M459 192v22" stroke="#2f9bff" stroke-width="2"/>
+<text x="472" y="210" font-size="22" font-weight="600" textLength="104" lengthAdjust="spacingAndGlyphs">AI &amp; LLMs</text>
+<path d="M589 192v22" stroke="#2f9bff" stroke-width="2"/>
+<text x="602" y="210" font-size="22" font-weight="600" textLength="44" lengthAdjust="spacingAndGlyphs">RAG</text>
 <text x="76" y="254" font-size="20" fill="#dbe6ff" textLength="466" lengthAdjust="spacingAndGlyphs">Building scalable backends and <tspan fill="#35a4ff" font-weight="600">AI-powered automation.</tspan></text>
 <path d="M76 292h200" stroke="#1c8cff" stroke-width="3"/>
 <path transform="translate(76 322) scale(1.25)" d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" fill="none" stroke="#2f9bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="380" font-size="16" fill="#e6eeff" textLength="86" lengthAdjust="spacingAndGlyphs">Clean Code</text>
